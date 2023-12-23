@@ -1,4 +1,14 @@
-Welcome to the Wiki-voor-papa wiki!
+**Welcome to the Wiki-voor-papa wiki!**
+
+- een hoofd
+eb vikd
+
+- lijst
+- je
+
+1. hhoi
+1. io 
+1. ben
 
 `[Blauwe woorden](website adres)`
 
